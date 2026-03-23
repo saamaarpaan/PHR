@@ -1,0 +1,16 @@
+node_modules/
+client/node_modules/
+client/dist/
+backend/node_modules/
+backend/uploads/
+backend/data/
+android/.gradle/
+.gradle-user-home/
+android/app/build/
+android/build/
+android/local.properties
+*.log
+Thumbs.db
+.DS_Store
+client/.env
+backend/.env

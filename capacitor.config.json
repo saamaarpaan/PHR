@@ -1,0 +1,8 @@
+{
+  "appId": "com.minorproject.medicalreports",
+  "appName": "MedScope Timeline",
+  "webDir": "client/dist",
+  "server": {
+    "androidScheme": "http"
+  }
+}
